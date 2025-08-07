@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delhi MSME Digital Ecosystem Platform - D-MDEP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="presentation-container">
+        <!-- Progress Bar -->
+        <div class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+        </div>
+        
+        <!-- Navigation -->
+        <div class="nav-controls">
+            <button class="nav-btn" id="prevBtn" aria-label="Previous slide">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                    <polyline points="15,18 9,12 15,6"></polyline>
+                </svg>
+            </button>
+            <span class="slide-counter">
+                <span id="currentSlide">1</span> / <span id="totalSlides">15</span>
+            </span>
+            <button class="nav-btn" id="nextBtn" aria-label="Next slide">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                    <polyline points="9,18 15,12 9,6"></polyline>
+                </svg>
+            </button>
+        </div>
+
+        <!-- Slides Container -->
+        <div class="slides-wrapper">
+            <!-- Slide 1: Title Slide -->
+            <div class="slide active" data-slide="1">
+                <div class="slide-content title-slide">
+                    <div class="hackathon-header">
+                        <div class="hackathon-badge">Industrial Ideathon 2025</div>
+                        <div class="problem-statement">PS04 - MSME Resilience</div>
+                    </div>
+                    <h1 class="main-title">Delhi MSME Digital Ecosystem Platform</h1>
+                    <h2 class="subtitle">D-MDEP</h2>
+                    <p class="tagline">Empowering Delhi's 2.66 Lakh MSMEs through Digital Transformation</p>
+                    <div class="title-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">₹40,00,000</span>
+                            <span class="stat-label">Prize Pool</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 2: Problem Statement -->
+            <div class="slide" data-slide="2">
+                <div class="slide-content">
+                    <h2 class="slide-title">The MSME Challenge</h2>
+                    <div class="problem-grid">
+                        <div class="problem-item">
+                            <div class="problem-icon">💸</div>
+                            <h3>Credit Gap Crisis</h3>
+                            <p>₹25 lakh crore national credit gap affects growth</p>
+                        </div>
+                        <div class="problem-item">
+                            <div class="problem-icon">📊</div>
+                            <h3>Limited Access</h3>
+                            <p>Only 20% MSMEs access formal credit</p>
+                        </div>
+                        <div class="problem-item">
+                            <div class="problem-icon">🏪</div>
+                            <h3>Scale Challenge</h3>
+                            <p>99% are micro enterprises with limited resources</p>
+                        </div>
+                        <div class="problem-item">
+                            <div class="problem-icon">🔗</div>
+                            <h3>Digital Divide</h3>
+                            <p>Poor marketplace connectivity and digital literacy</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 3: Market Opportunity -->
+            <div class="slide" data-slide="3">
+                <div class="slide-content">
+                    <h2 class="slide-title">Market Opportunity</h2>
+                    <div class="market-stats">
+                        <div class="stat-card primary">
+                            <div class="stat-number">2,65,990</div>
+                            <div class="stat-description">Registered MSMEs in Delhi</div>
+                        </div>
+                        <div class="stat-card secondary">
+                            <div class="stat-number">51%</div>
+                            <div class="stat-description">Funding improvement with e-commerce integration</div>
+                        </div>
+                        <div class="stat-card accent">
+                            <div class="stat-number">₹400 Cr</div>
+                            <div class="stat-description">Government venture fund support</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 4: Solution Overview -->
+            <div class="slide" data-slide="4">
+                <div class="slide-content">
+                    <h2 class="slide-title">Our Solution: D-MDEP</h2>
+                    <div class="solution-diagram">
+                        <div class="solution-core">
+                            <h3>Delhi MSME Digital Ecosystem Platform</h3>
+                        </div>
+                        <div class="solution-components">
+                            <div class="component">
+                                <div class="component-icon">🤖</div>
+                                <span>AI Credit Scoring</span>
+                            </div>
+                            <div class="component">
+                                <div class="component-icon">🏪</div>
+                                <span>B2B Marketplace</span>
+                            </div>
+                            <div class="component">
+                                <div class="component-icon">⚙️</div>
+                                <span>Zero-Setup ERP</span>
+                            </div>
+                            <div class="component">
+                                <div class="component-icon">📚</div>
+                                <span>Skill Development</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 5: Key Features -->
+            <div class="slide" data-slide="5">
+                <div class="slide-content">
+                    <h2 class="slide-title">Key Features</h2>
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <div class="feature-header">
+                                <div class="feature-icon">🤖</div>
+                                <h3>AI-Powered Credit Scoring</h3>
+                            </div>
+                            <p>Analyzes transaction data, social media, GST returns for instant pre-approval up to ₹50 lakhs</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-header">
+                                <div class="feature-icon">🏪</div>
+                                <h3>B2B Marketplace</h3>
+                            </div>
+                            <p>Hyperlocal discovery within 50km, smart contracts, GeM integration</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-header">
+                                <div class="feature-icon">⚙️</div>
+                                <h3>Zero-Setup ERP Suite</h3>
+                            </div>
+                            <p>WhatsApp-based interface, Hindi/English support, automated GST filing</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-header">
+                                <div class="feature-icon">📚</div>
+                                <h3>Skill Development Hub</h3>
+                            </div>
+                            <p>AI-driven personalized learning, video mentorship, digital literacy bootcamps</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 6: Technology Architecture -->
+            <div class="slide" data-slide="6">
+                <div class="slide-content">
+                    <h2 class="slide-title">Technology Architecture</h2>
+                    <div class="architecture-diagram">
+                        <div class="arch-layer">
+                            <h4>Frontend Layer</h4>
+                            <div class="arch-items">
+                                <span class="arch-item">React Native App</span>
+                                <span class="arch-item">WhatsApp Bot</span>
+                                <span class="arch-item">Web Portal</span>
+                            </div>
+                        </div>
+                        <div class="arch-layer">
+                            <h4>AI & Analytics</h4>
+                            <div class="arch-items">
+                                <span class="arch-item">Credit Scoring ML</span>
+                                <span class="arch-item">NLP Processing</span>
+                                <span class="arch-item">Recommendation Engine</span>
+                            </div>
+                        </div>
+                        <div class="arch-layer">
+                            <h4>Integration Layer</h4>
+                            <div class="arch-items">
+                                <span class="arch-item">Banking APIs</span>
+                                <span class="arch-item">GST Network</span>
+                                <span class="arch-item">GeM Integration</span>
+                            </div>
+                        </div>
+                        <div class="arch-layer">
+                            <h4>Data Layer</h4>
+                            <div class="arch-items">
+                                <span class="arch-item">MongoDB</span>
+                                <span class="arch-item">Redis Cache</span>
+                                <span class="arch-item">Data Lake</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 7: User Journey -->
+            <div class="slide" data-slide="7">
+                <div class="slide-content">
+                    <h2 class="slide-title">User Journey</h2>
+                    <div class="journey-flow">
+                        <div class="journey-step">
+                            <div class="step-number">1</div>
+                            <h4>Registration</h4>
+                            <p>Simple WhatsApp onboarding with GST verification</p>
+                        </div>
+                        <div class="journey-arrow">→</div>
+                        <div class="journey-step">
+                            <div class="step-number">2</div>
+                            <h4>Credit Assessment</h4>
+                            <p>AI analyzes business data for instant credit scoring</p>
+                        </div>
+                        <div class="journey-arrow">→</div>
+                        <div class="journey-step">
+                            <div class="step-number">3</div>
+                            <h4>Marketplace Access</h4>
+                            <p>Discover local buyers/suppliers with smart matching</p>
+                        </div>
+                        <div class="journey-arrow">→</div>
+                        <div class="journey-step">
+                            <div class="step-number">4</div>
+                            <h4>Growth & Learning</h4>
+                            <p>Access ERP tools and skill development programs</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 8: Competitive Advantage -->
+            <div class="slide" data-slide="8">
+                <div class="slide-content">
+                    <h2 class="slide-title">What Makes D-MDEP Unique</h2>
+                    <div class="advantages-list">
+                        <div class="advantage-item">
+                            <div class="advantage-icon">🎯</div>
+                            <div>
+                                <h4>Alternative Credit Scoring</h4>
+                                <p>Using non-traditional data for underserved MSMEs</p>
+                            </div>
+                        </div>
+                        <div class="advantage-item">
+                            <div class="advantage-icon">🧠</div>
+                            <div>
+                                <h4>AI-Driven Matching</h4>
+                                <p>Smart buyer-seller connections within Delhi clusters</p>
+                            </div>
+                        </div>
+                        <div class="advantage-item">
+                            <div class="advantage-icon">🎤</div>
+                            <div>
+                                <h4>Voice-First Interface</h4>
+                                <p>Hindi/English support for inclusive adoption</p>
+                            </div>
+                        </div>
+                        <div class="advantage-item">
+                            <div class="advantage-icon">🏛️</div>
+                            <div>
+                                <h4>Government Integration</h4>
+                                <p>Built-in scheme navigator and compliance support</p>
+                            </div>
+                        </div>
+                        <div class="advantage-item">
+                            <div class="advantage-icon">📍</div>
+                            <div>
+                                <h4>Delhi-Specific Focus</h4>
+                                <p>Hyperlocal cluster integration and regional insights</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 9: Business Model -->
+            <div class="slide" data-slide="9">
+                <div class="slide-content">
+                    <h2 class="slide-title">Business Model</h2>
+                    <div class="business-model">
+                        <div class="revenue-streams">
+                            <h3>Revenue Streams</h3>
+                            <div class="revenue-item">
+                                <span class="revenue-source">Loan Disbursement Commission</span>
+                                <span class="revenue-rate">2-3%</span>
+                            </div>
+                            <div class="revenue-item">
+                                <span class="revenue-source">Marketplace Transaction Fees</span>
+                                <span class="revenue-rate">1-2%</span>
+                            </div>
+                            <div class="revenue-item">
+                                <span class="revenue-source">Premium ERP Subscription</span>
+                                <span class="revenue-rate">₹500/month</span>
+                            </div>
+                        </div>
+                        <div class="projections">
+                            <h3>Growth Projections</h3>
+                            <div class="projection-item">
+                                <span class="projection-metric">Year 1 Users</span>
+                                <span class="projection-value">10,000 MSMEs</span>
+                            </div>
+                            <div class="projection-item">
+                                <span class="projection-metric">Year 2 Revenue</span>
+                                <span class="projection-value">₹15 crore</span>
+                            </div>
+                            <div class="projection-item">
+                                <span class="projection-metric">Year 2 Users</span>
+                                <span class="projection-value">50,000 MSMEs</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 10: Implementation Roadmap -->
+            <div class="slide" data-slide="10">
+                <div class="slide-content">
+                    <h2 class="slide-title">Implementation Roadmap</h2>
+                    <div class="roadmap">
+                        <div class="phase-card">
+                            <div class="phase-header">
+                                <h3>Phase 1</h3>
+                                <span class="phase-timeline">3 months</span>
+                            </div>
+                            <p>MVP with 1,000 MSMEs, basic credit scoring, simple marketplace</p>
+                        </div>
+                        <div class="phase-card">
+                            <div class="phase-header">
+                                <h3>Phase 2</h3>
+                                <span class="phase-timeline">6 months</span>
+                            </div>
+                            <p>AI optimization, government scheme integration, all Delhi clusters</p>
+                        </div>
+                        <div class="phase-card">
+                            <div class="phase-header">
+                                <h3>Phase 3</h3>
+                                <span class="phase-timeline">12 months</span>
+                            </div>
+                            <p>Pan-NCR expansion, advanced analytics, corporate partnerships</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 11: Market Impact -->
+            <div class="slide" data-slide="11">
+                <div class="slide-content">
+                    <h2 class="slide-title">Projected Market Impact</h2>
+                    <div class="impact-metrics">
+                        <div class="impact-card">
+                            <div class="impact-icon">👥</div>
+                            <div class="impact-number">50,000+</div>
+                            <div class="impact-description">MSME workers directly impacted</div>
+                        </div>
+                        <div class="impact-card">
+                            <div class="impact-icon">🏦</div>
+                            <div class="impact-number">80%</div>
+                            <div class="impact-description">Improvement in credit access for underserved segments</div>
+                        </div>
+                        <div class="impact-card">
+                            <div class="impact-icon">📈</div>
+                            <div class="impact-number">3x</div>
+                            <div class="impact-description">Expected revenue growth for participating MSMEs</div>
+                        </div>
+                    </div>
+                    <div class="government-alignment">
+                        <h3>Government Alignment</h3>
+                        <p>Perfectly aligned with ₹400 crore venture fund and NEEEV programme initiatives</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 12: Team -->
+            <div class="slide" data-slide="12">
+                <div class="slide-content">
+                    <h2 class="slide-title">Our Team</h2>
+                    <div class="team-grid">
+                        <div class="team-member">
+                            <div class="member-avatar">👨‍💻</div>
+                            <h4>Tech Lead</h4>
+                            <p>10+ years in fintech & AI</p>
+                        </div>
+                        <div class="team-member">
+                            <div class="member-avatar">👩‍💼</div>
+                            <h4>Business Lead</h4>
+                            <p>MSME sector expertise</p>
+                        </div>
+                        <div class="team-member">
+                            <div class="member-avatar">👨‍🔬</div>
+                            <h4>Data Scientist</h4>
+                            <p>ML/AI specialist</p>
+                        </div>
+                        <div class="team-member">
+                            <div class="member-avatar">👩‍🎨</div>
+                            <h4>UX Designer</h4>
+                            <p>Inclusive design focus</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 13: Financial Projections -->
+            <div class="slide" data-slide="13">
+                <div class="slide-content">
+                    <h2 class="slide-title">Financial Projections</h2>
+                    <div class="financial-chart">
+                        <div class="chart-container" style="position: relative; height: 300px;">
+                            <canvas id="revenueChart"></canvas>
+                        </div>
+                        <div class="financial-highlights">
+                            <div class="highlight-item">
+                                <span class="highlight-label">Break-even</span>
+                                <span class="highlight-value">Month 18</span>
+                            </div>
+                            <div class="highlight-item">
+                                <span class="highlight-label">ROI</span>
+                                <span class="highlight-value">300% by Year 3</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 14: Call to Action -->
+            <div class="slide" data-slide="14">
+                <div class="slide-content cta-slide">
+                    <h2 class="slide-title">Ready to Transform Delhi's MSME Ecosystem?</h2>
+                    <div class="cta-content">
+                        <div class="investment-ask">
+                            <h3>Investment Ask: ₹5 Crore</h3>
+                            <p>For 18-month runway to achieve profitability</p>
+                        </div>
+                        <div class="next-steps">
+                            <h4>Next Steps</h4>
+                            <ul>
+                                <li>Pilot with 100 MSMEs in Okhla Industrial Area</li>
+                                <li>Partnership discussions with DSIIDC</li>
+                                <li>Technical integration with GST Network</li>
+                                <li>Regulatory compliance framework</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 15: Thank You -->
+            <div class="slide" data-slide="15">
+                <div class="slide-content thank-you-slide">
+                    <h1>Thank You</h1>
+                    <h2>Delhi MSME Digital Ecosystem Platform</h2>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <span class="contact-label">Email:</span>
+                            <span class="contact-value">team@d-mdep.in</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-label">Website:</span>
+                            <span class="contact-value">www.d-mdep.in</span>
+                        </div>
+                    </div>
+                    <p class="closing-message">Empowering Delhi's MSMEs for a Digital Future</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
